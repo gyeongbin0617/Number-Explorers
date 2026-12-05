@@ -25,7 +25,34 @@
 
 ## 📂 저장소 구조 및 실행 안내
 
-```text
-├── NumberExplorers_2.3/   # C11 / SDL2 소스 코드 (include/, src/) 및 리소스 (Assets/)
-├── docs/                  # 설계 산출물, 다이어그램 및 테스트 결과 문서 (v2.3 동기화)
-└── README.md              # 프로젝트 개요 및 문서 안내
+    ├── NumberExplorers_2.3/   # C11 / SDL2 소스 코드 (include/, src/) 및 리소스 (Assets/)
+    ├── docs/                  # 설계 산출물, 다이어그램 및 테스트 결과 문서 (v2.3 동기화)
+    └── README.md              # 프로젝트 개요 및 문서 안내
+
+- **바로 실행하기 (Windows)**: 우측 **Releases**에서 `NumberExplorers_2.3.zip`을 내려받아 압축 해제 후 `NumberExplorers.exe`를 실행합니다.
+- **직접 빌드하기**: `NumberExplorers_2.3/` 경로에서 C11 컴파일러와 `SDL2`, `SDL2_image`, `SDL2_ttf`, `SDL2_mixer` 라이브러리를 연결하여 컴파일합니다.
+
+---
+
+## 📑 상세 프로젝트 문서 (`docs/`)
+
+### 1. 계획 · 설계 · 명세 문서
+- 📋 **[프로젝트 관리 계획서 (PROJECT_PLAN.md)](./docs/PROJECT_PLAN.md)**
+  - 프로젝트 목표, 일정·역할 분담, 형상 관리 전략 및 C11/SDL2 기술 타진 근거
+- 📐 **[시스템 아키텍처 및 품질 시나리오 (ARCHITECTURE.md)](./docs/ARCHITECTURE.md)**
+  - 계층별 모듈화 구조, 클래스·구현 매핑표, 기능·비기능 요구사항 및 품질 속성 시나리오
+- 📝 **[유스케이스 상세 명세서 (USECASE.md)](./docs/USECASE.md)**
+  - `UC-01` ~ `UC-04` 전체 흐름, 대안 흐름, 예외·경계 조건 및 사후 조건 명세
+
+### 2. 설계 다이어그램 (`v2.3`)
+- 🎯 **[임팩트 매핑 (IMPACT_MAPPING.png)](./docs/IMPACT_MAPPING.png)** · 📅 **[작업 분할 구조 (WBS_DIAGRAM.png)](./docs/WBS_DIAGRAM.png)**
+- 🧭 **[유스케이스 다이어그램 (USECASE_DIAGRAM.png)](./docs/USECASE_DIAGRAM.png)** · 🏗️ **[클래스 다이어그램 (CLASS_DIAGRAM.png)](./docs/CLASS_DIAGRAM.png)**
+- 🔄 **시퀀스 다이어그램**: [UC-01 (게임)](./docs/SEQUENCE_DIAGRAM_UC01.png) · [UC-02 (학습)](./docs/SEQUENCE_DIAGRAM_UC02.png) · [UC-03 (오답노트)](./docs/SEQUENCE_DIAGRAM_UC03.png) · [UC-04 (인벤토리)](./docs/SEQUENCE_DIAGRAM_UC04.png)
+
+### 3. 리팩터링 및 검증 증빙
+- 🧩 **[코드 모듈화 및 리팩터링 정리 (CODE_REFACTORING.pdf)](./docs/CODE_REFACTORING.pdf)**
+  - 오답노트(`review_logic.c`) 방어 로직 및 상점 UI(`scene_shop.c`) 캡슐화·비즈니스 로직 분리 내역
+- 🧪 **[코드 정리 및 단위 테스트 결과 (TEST_RESULT.pdf)](./docs/TEST_RESULT.pdf)**
+  - `train_rule.c` 모듈 분리 및 `<assert.h>` 기반 핵심 로직 자동화 테스트(`test_core_games.exe`) 검증 결과
+- ✅ **[기능별 시나리오 테스트 케이스 (TEST_CASES.pdf)](./docs/TEST_CASES.pdf)**
+  - 369 박수 게임, 환경 설정, 핵심 기능 코드에 대한 기대 결과·실제 동작 대조 명세
