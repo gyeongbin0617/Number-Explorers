@@ -35,6 +35,5 @@
 
 ```text
 ├── NumberExplorers_2.3/   # C11 / SDL2 소스 코드 (include/, src/) 및 리소스 (Assets/)
-├── docs/                  # 설계 산출물 및 다이어그램 문서 (v2.3 동기화)
-├── modularization/        # 규칙·UI 계층 모듈화 작업 내역
+├── docs/                  # 설계 산출물, 다이어그램 및 테스트 결과 문서 (v2.3 동기화)
 └── README.md              # 프로젝트 개요 및 문서 안내
